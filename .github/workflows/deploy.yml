@@ -25,7 +25,7 @@ jobs:
       - name: Preparar sitio web
         run: |
           mkdir -p _site
-          cp index.html _site/index.html
+          cp index.html manifest.webmanifest sw.js icon-192.png icon-512.png _site/
           touch _site/.nojekyll
       - name: Subir artefacto
         uses: actions/upload-pages-artifact@v3
