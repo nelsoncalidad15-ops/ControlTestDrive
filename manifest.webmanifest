@@ -1,7 +1,7 @@
 {
   "id": "/ControlTestDrive/",
-  "name": "Autosol · Fleet Control",
-  "short_name": "Autosol",
+  "name": "Autosol - Demos",
+  "short_name": "Autosol - Demos",
   "description": "Control de flota Test Drive / Demo · Autosol Jujuy y Salta",
   "start_url": "/ControlTestDrive/",
   "scope": "/ControlTestDrive/",
