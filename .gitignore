@@ -1,0 +1,13 @@
+.edge-*/
+.site-tools/
+site-preview/
+.openai/
+*.tar.gz
+*.zip
+mobile-preview.png
+apps-script/
+src/
+tests/
+INSTALAR.html
+correo-ejemplo.html
+build-*.py
